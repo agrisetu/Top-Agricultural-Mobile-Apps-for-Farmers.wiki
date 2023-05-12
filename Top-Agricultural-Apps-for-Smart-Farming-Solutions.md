@@ -1,4 +1,4 @@
-![Agrisetu](http://agrisetu.com/wp-content/uploads/2022/12/image21.png)
+![Agrisetu](https://scontent.fdel4-2.fna.fbcdn.net/v/t39.30808-6/345832293_776481123857324_72407912219328049_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=730e14&_nc_ohc=KE50VHK9ay0AX9tAN1b&_nc_oc=AQlZ3Mj1x2iIkfHh4IZ3TF5BC-tGk1Z4FTM8P572zCIHUF3wsvhaMj74vXYYE4P-_xg&_nc_ht=scontent.fdel4-2.fna&oh=00_AfBnXlezAvH5ASHHZ5uFMftk8e3h3qCYgG9CMF9gY8Ac9g&oe=64631A80)
 
 With the advent of technology, agriculture has witnessed significant changes in recent years. The use of [agricultural mobile apps](https://agrisetu.com/) has become increasingly popular among farmers, and these apps have revolutionized the way farming is done. These apps have made it easier for farmers to manage their farms, access information about weather conditions, crop prices, and market trends, among other things.
 Agrisetu App is one of the [best agriculture mobile apps in India](https://agrisetu.com/), designed specifically for farmers. This app provides farmers with all the necessary information they need to run their farms efficiently. It is a comprehensive app that covers everything from weather forecasts to market prices.
